@@ -1,22 +1,22 @@
-# Citrix Virtual Apps and Desktops – Hands-On Lab
+# Windows & Citrix Infrastructure – Automations and Learning Modules
 
-## Overview
-This repository documents a complete hands-on Citrix Virtual Apps and Desktops (CVAD) lab
-built from scratch to demonstrate real-world Citrix administration skills.
+This repository contains a combination of **production-grade infrastructure automations** and **hands-on learning modules** developed through my work as a Senior Infrastructure Engineer in a fintech environment.
 
-## Skills Covered
-- Citrix architecture and core components
-- Machine Catalogs and Delivery Groups
-- Application and desktop publishing
-- Citrix policies and HDX optimization
-- FSLogix profile management
-- Monitoring and troubleshooting using Citrix Director
-- Break/fix operational scenarios
+## What This Repository Covers
+- PowerShell automations for Windows Server and Citrix infrastructure operations  
+- Daily health checks, monitoring, and validation workflows  
+- Citrix Virtual Apps and Desktops operational automation  
+- Reduction of manual and repetitive administrative tasks  
 
-## Architecture Flow
-User → StoreFront → Delivery Controller → VDA → ICA Session
+## Learning Modules
+In addition to automation, the repository includes structured learning modules that document:
+- Infrastructure architecture and component interactions  
+- Configuration baselines and validation steps  
+- Troubleshooting and break/fix scenarios  
+- Operational lessons learned from enterprise environments  
 
-## Purpose
-This lab is designed to mirror enterprise Citrix environments and focuses on operational
-readiness rather than certification-only knowledge.
+## Focus
+The content reflects **real-world infrastructure operations**, emphasising reliability, maintainability, and clear documentation over theoretical examples.
 
+## Disclaimer
+All content is sanitised. Organisation-specific data and sensitive information have been removed.
